@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contato - Cícero Bomfim</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Menu de navegação fixo no topo -->
+  <nav id="menu">
+    <ul>
+      <li><a href="index.html">Sobre mim</a></li>
+      <li><a href="formacao.html">Formação</a></li>
+      <li><a href="portfolio.html">Portfólio</a></li>
+      <li><a href="contato.html" class="ativo">Contato</a></li>
+    </ul>
+    <button id="btnMenu" onclick="abrirMenu()"></button>
+  </nav>
+
+  <!-- Conteúdo principal da página -->
+  <main>
+
+    <h1>Contato</h1>
+    <p>Preencha o formulário abaixo para entrar em contato comigo.</p>
+
+    <!-- Informações de contato direto -->
+    <section id="info-contato">
+      <h2>Informações de Contato</h2>
+      <ul>
+        <li> E-mail: <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="fc9f959f998e9396ca8c90898fbc9b919d9590d29f9391">[email&#160;protected]</a></li>
+        <li> UNINTER - Engenharia de Software</li>
+      </ul>
+    </section>
+
+    <!-- Formulário de contato com validação JavaScript -->
+    <section id="formulario">
+      <h2>Envie uma Mensagem</h2>
+
+      <!-- O atributo novalidate desativa a validação padrão do browser -->
+      <!-- A validação é feita manualmente pelo JavaScript -->
+      <form id="formContato" novalidate>
+
+        <!-- Campo Nome -->
+        <div class="campo">
+          <label for="nome">Nome: *</label>
+          <input type="text" id="nome" name="nome" placeholder="Seu nome completo" />
+          <!-- Parágrafo que exibe a mensagem de erro (controlado pelo JS) -->
+          <p class="erro" id="erroNome"></p>
+        </div>
+
+        <!-- Campo E-mail -->
+        <div class="campo">
+          <label for="email">E-mail: *</label>
+          <input type="email" id="email" name="email" placeholder="seu@email.com" />
+          <p class="erro" id="erroEmail"></p>
+        </div>
+
+        <!-- Campo Mensagem -->
+        <div class="campo">
+          <label for="mensagem">Mensagem: *</label>
+          <textarea id="mensagem" name="mensagem" rows="5" placeholder="Digite sua mensagem..."></textarea>
+          <p class="erro" id="erroMensagem"></p>
+        </div>
+
+        <!-- Botão de envio -->
+        <button type="submit" id="btnEnviar">Enviar Mensagem</button>
+
+      </form>
+
+      <!-- Mensagem de sucesso, oculta por padrão, exibida pelo JS -->
+      <div id="msgSucesso" style="display: none;">
+        <p> Mensagem enviada com sucesso! Entrarei em contato em breve.</p>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- Rodapé da página --

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio - Cícero Bomfim</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Menu de navegação fixo no topo -->
+  <nav id="menu">
+    <ul>
+      <li><a href="index.html">Sobre mim</a></li>
+      <li><a href="formacao.html">Formação</a></li>
+      <li><a href="portfolio.html" class="ativo">Portfólio</a></li>
+      <li><a href="contato.html">Contato</a></li>
+    </ul>
+    <button id="btnMenu" onclick="abrirMenu()"></button>
+  </nav>
+
+  <!-- Conteúdo principal da página -->
+  <main>
+
+    <h1>Portfólio</h1>
+    <p>Projetos desenvolvidos durante minha jornada na Engenharia de Software.</p>
+
+    <!-- Projeto principal -->
+    <section id="projetos">
+      <h2>Meus Projetos</h2>
+
+      <!-- Projeto em destaque -->
+      <div class="card-projeto destaque">
+        <h3>Software de Controle Jurídico para Advogados</h3>
+        <p><strong>Tipo:</strong> Sistema Web</p>
+        <p><strong>Status:</strong> Em desenvolvimento</p>
+        <p>
+          Sistema para escritórios de advocacia e advogados autônomos,
+          com controle de processos, prazos, clientes e documentos.
+          O projeto une minha experiência no Direito com o aprendizado
+          em Engenharia de Software.
+        </p>
+
+        <!-- Funcionalidades planejadas -->
+        <h4>O que o sistema vai ter:</h4>
+        <ul>
+          <li>Cadastro de processos jurídicos</li>
+          <li>Controle de prazos e audiências</li>
+          <li>Gestão de clientes</li>
+          <li>Armazenamento de documentos</li>
+          <li>Relatórios e alertas de prazo</li>
+        </ul>
+
+        <!-- Tecnologias -->
+        <p><strong>Tecnologias:</strong> HTML, CSS, JavaScript, Banco de Dados</p>
+
+        <span class="status andamento">Em desenvolvimento</span>
+      </div>
+
+      <!-- Projeto acadêmico -->
+      <div class="card-projeto">
+        <h3>Portfólio Pessoal</h3>
+        <p><strong>Tipo:</strong> Site HTML/CSS/JS</p>
+        <p><strong>Status:</strong> Concluído</p>
+        <p>
+          Este portfólio foi desenvolvido como atividade prática da
+          disciplina Fundamentos da Programação Web na UNINTER.
+          Aplicação de HTML5, CSS3 e JavaScript puro.
+        </p>
+        <p><strong>Tecnologias:</strong> HTML5, CSS3, JavaScript</p>
+        <span class="status concluido">Concluído</span>
+      </div>
+
+      <!-- Espaço para futuros projetos -->
+      <div class="card-projeto">
+        <h3>Mais projetos em breve...</h3>
+        <p>
+          Novos projetos serão adicionados conforme avanço no curso
+          de Engenharia de Software.
+        </p>
+        <span class="status andamento">Em breve</span>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- Rodapé da página -->
+  <footer>
+    <p>Cicero Bomfim do Nascimento - 2026</p>
+  </footer>
+
+  <script src="main.js"></script>
+
+</body>
+</html>

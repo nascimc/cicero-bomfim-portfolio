@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Formação - Cícero Bomfim</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Menu de navegação fixo no topo -->
+  <nav id="menu">
+    <ul>
+      <li><a href="index.html">Sobre mim</a></li>
+      <li><a href="formacao.html" class="ativo">Formação</a></li>
+      <li><a href="portfolio.html">Portfólio</a></li>
+      <li><a href="contato.html">Contato</a></li>
+    </ul>
+    <button id="btnMenu" onclick="abrirMenu()"></button>
+  </nav>
+
+  <!-- Conteúdo principal da página -->
+  <main>
+
+    <h1>Formação</h1>
+
+    <!-- Formação acadêmica -->
+    <section id="academica">
+      <h2>Formação Acadêmica</h2>
+
+      <!-- Curso atual -->
+      <div class="card-formacao">
+        <h3>Engenharia de Software</h3>
+        <p><strong>Instituição:</strong> UNINTER - Centro Universitário Internacional</p>
+        <p><strong>Período:</strong> 2024 - Em andamento</p>
+        <p>
+          Graduação focada em desenvolvimento de sistemas, programação web,
+          banco de dados e boas práticas de software.
+        </p>
+        <span class="status andamento">Em andamento</span>
+      </div>
+
+      <!-- Curso anterior -->
+      <div class="card-formacao">
+        <h3>Bacharelado em Direito</h3>
+        <p><strong>Instituição:</strong> Instituição de Ensino Superior</p>
+        <p><strong>Período:</strong> Concluído</p>
+        <p>
+          Formação completa em ciências jurídicas, com foco em direito civil,
+          processual, constitucional e trabalhista.
+        </p>
+        <span class="status concluido">Concluído</span>
+      </div>
+    </section>
+
+    <!-- Cursos complementares -->
+    <section id="cursos">
+      <h2>Cursos Complementares</h2>
+
+      <div class="card-formacao">
+        <h3>Fundamentos da Programação Web</h3>
+        <p><strong>Instituição:</strong> UNINTER</p>
+        <p>HTML5, CSS3 e JavaScript básico.</p>
+        <span class="status andamento">Em andamento</span>
+      </div>
+
+      <div class="card-formacao">
+        <h3>Lógica de Programação</h3>
+        <p><strong>Instituição:</strong> UNINTER</p>
+        <p>Algoritmos, pseudocódigo e pensamento computacional.</p>
+        <span class="status concluido">Concluído</span>
+      </div>
+
+      <div class="card-formacao">
+        <h3>Direito Digital e LGPD</h3>
+        <p><strong>Instituição:</strong> Estudo autodidata</p>
+        <p>Lei Geral de Proteção de Dados e impactos no mercado digital.</p>
+        <span class="status concluido">Concluído</span>
+      </div>
+    </section>
+
+    <!-- Idiomas -->
+    <section id="idiomas">
+      <h2>Idiomas</h2>
+      <ul>
+        <li>Português — Nativo</li>
+        <li>Inglês — Básico (leitura técnica)</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- Rodapé da página -->
+  <footer>
+    <p>Cicero Bomfim do Nascimento - 2026</p>
+  </footer>
+
+  <script src="main.js"></script>
+
+</body>
+</html>

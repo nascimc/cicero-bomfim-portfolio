@@ -1,0 +1,339 @@
+/* =============================================
+   style.css - Estilos do Portfólio
+   Cícero Bomfim do Nascimento
+   Disciplina: Fundamentos da Programação Web
+   UNINTER - 2025
+============================================= */
+
+/* Reset básico para remover margens e paddings padrão do browser */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Estilo geral do body */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  color: #333333;
+  line-height: 1.6;
+}
+
+/* =============================================
+   MENU DE NAVEGAÇÃO
+============================================= */
+
+/* Container do menu fixo no topo */
+#menu {
+  background-color: #2c3e50;
+  padding: 0 20px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 55px;
+}
+
+/* Lista de links do menu */
+#menu ul {
+  list-style: none;
+  display: flex;
+  gap: 10px;
+}
+
+/* Links do menu */
+#menu ul li a {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  transition: background-color 0.2s;
+}
+
+/* Hover e link da página atual */
+#menu ul li a:hover,
+#menu ul li a.ativo {
+  background-color: #3498db;
+}
+
+/* Botão hamburguer - visível só no celular */
+#btnMenu {
+  display: none;
+  background: none;
+  border: none;
+  color: #ffffff;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+/* =============================================
+   CONTEÚDO PRINCIPAL
+============================================= */
+
+/* Espaço acima do conteúdo para não ficar atrás do menu fixo */
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 75px 20px 40px 20px;
+}
+
+/* Títulos */
+h1 {
+  font-size: 2rem;
+  color: #2c3e50;
+  margin-bottom: 10px;
+  border-bottom: 3px solid #3498db;
+  padding-bottom: 8px;
+}
+
+h2 {
+  font-size: 1.4rem;
+  color: #2c3e50;
+  margin: 30px 0 15px 0;
+}
+
+h3 {
+  font-size: 1.1rem;
+  color: #34495e;
+  margin-bottom: 8px;
+}
+
+h4 {
+  font-size: 1rem;
+  color: #34495e;
+  margin: 12px 0 8px 0;
+}
+
+/* Parágrafos */
+p {
+  margin-bottom: 10px;
+  color: #555555;
+}
+
+/* Listas */
+ul {
+  list-style: disc;
+  margin-left: 20px;
+  margin-bottom: 15px;
+}
+
+ul li {
+  margin-bottom: 5px;
+  color: #555555;
+}
+
+/* Seções dentro do main */
+section {
+  margin-bottom: 40px;
+}
+
+/* Seção de apresentação (hero) */
+#apresentacao {
+  background-color: #2c3e50;
+  color: #ffffff;
+  padding: 40px 30px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+#apresentacao h1 {
+  color: #ffffff;
+  border-bottom: none;
+  font-size: 2.2rem;
+}
+
+#apresentacao p {
+  color: #bdc3c7;
+  font-size: 1.1rem;
+  margin-top: 8px;
+}
+
+/* =============================================
+   CARDS DE FORMAÇÃO E PROJETOS
+============================================= */
+
+/* Card reutilizável */
+.card-formacao,
+.card-projeto {
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+}
+
+/* Card de destaque (projeto principal) */
+.card-projeto.destaque {
+  border-left: 4px solid #3498db;
+  background-color: #f0f7ff;
+}
+
+/* =============================================
+   STATUS (badges)
+============================================= */
+
+.status {
+  display: inline-block;
+  font-size: 0.8rem;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* Status: em andamento */
+.status.andamento {
+  background-color: #fef9e7;
+  color: #d4a017;
+  border: 1px solid #d4a017;
+}
+
+/* Status: concluído */
+.status.concluido {
+  background-color: #eafaf1;
+  color: #1e8449;
+  border: 1px solid #1e8449;
+}
+
+/* =============================================
+   FORMULÁRIO DE CONTATO
+============================================= */
+
+/* Container de cada campo do formulário */
+.campo {
+  margin-bottom: 18px;
+}
+
+/* Labels dos campos */
+.campo label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #2c3e50;
+}
+
+/* Campos de texto e textarea */
+.campo input,
+.campo textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #cccccc;
+  border-radius: 5px;
+  font-size: 0.95rem;
+  font-family: Arial, sans-serif;
+  outline: none;
+}
+
+/* Foco no campo */
+.campo input:focus,
+.campo textarea:focus {
+  border-color: #3498db;
+}
+
+/* Campo com erro (classe adicionada pelo JavaScript) */
+.campo input.erro-campo,
+.campo textarea.erro-campo {
+  border-color: #e74c3c;
+  background-color: #fff8f8;
+}
+
+/* Texto de erro abaixo do campo */
+p.erro {
+  color: #e74c3c;
+  font-size: 0.85rem;
+  margin-top: 4px;
+  margin-bottom: 0;
+  min-height: 18px;
+}
+
+/* Botão de envio do formulário */
+#btnEnviar {
+  background-color: #3498db;
+  color: #ffffff;
+  border: none;
+  padding: 12px 30px;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#btnEnviar:hover {
+  background-color: #2980b9;
+}
+
+/* Mensagem de sucesso após envio */
+#msgSucesso {
+  background-color: #eafaf1;
+  border: 1px solid #1e8449;
+  border-radius: 5px;
+  padding: 15px;
+  margin-top: 20px;
+  color: #1e8449;
+  font-weight: bold;
+}
+
+/* =============================================
+   RODAPÉ
+============================================= */
+
+footer {
+  background-color: #2c3e50;
+  color: #bdc3c7;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+  margin-top: 40px;
+}
+
+/* =============================================
+   RESPONSIVIDADE - CELULAR
+============================================= */
+
+@media (max-width: 600px) {
+
+  /* Esconde os links do menu no celular por padrão */
+  #menu ul {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 55px;
+    left: 0;
+    width: 100%;
+    background-color: #2c3e50;
+    padding: 10px 0;
+    gap: 0;
+  }
+
+  /* Exibe o menu quando a classe 'aberto' é adicionada pelo JavaScript */
+  #menu ul.aberto {
+    display: flex;
+  }
+
+  /* Exibe o botão hamburguer no celular */
+  #btnMenu {
+    display: block;
+  }
+
+  /* Links do menu em tela cheia no mobile */
+  #menu ul li a {
+    display: block;
+    padding: 12px 20px;
+    border-radius: 0;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  #apresentacao h1 {
+    font-size: 1.6rem;
+  }
+}
